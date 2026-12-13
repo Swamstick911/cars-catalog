@@ -1,5 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Dangrek&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-dangrek: "Dangrek", sans-serif;
+  --font-bungee: "Bungee", sans-serif;
 }
