@@ -3,7 +3,7 @@ import carsLogo from './assets/cars-logo.png';
 import LMcQ from './assets/lightning-mcq.png';
 import DocH from './assets/doc-hudson.png';
 
-export default function Landing() {
+export default function Landing({ onStart }) {
     return (
         <div className="relative flex min-h-screen items-center justify-center bg-cover" style={{ backgroundImage: `url(${webBg})`}}>
             <div className='absolute inset-0 bg-white/74' />
@@ -21,7 +21,9 @@ export default function Landing() {
                     Catalog for Da Cars
                 </h1>
 
-                <button className='font-bungee mt-12 rounded-2xl bg-neutral-800 px-3 py-2 text-3xl font-black tracking-wider text-white shadow-lg transition hover:scale-105 hover:bg-neutral-900'>
+                <button className='font-bungee mt-12 rounded-2xl bg-neutral-800 px-3 py-2 text-3xl font-black tracking-wider text-white shadow-lg transition hover:scale-105 hover:bg-neutral-900'
+                    onClick={onStart}
+                >
                     LESS GOO
                 </button>
             </div>
