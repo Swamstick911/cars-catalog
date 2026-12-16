@@ -1,4 +1,5 @@
 import catalogTop from './assets/catalog-top.png';
+import cars from './cars';
 
 export default function Catalog() {
     return (
@@ -38,9 +39,15 @@ export default function Catalog() {
                 </div>
 
                 <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-12'>
-                    <div className='aspect-square bg-white border-2 border-[#FF000] transition duration-300 hover:scale-105'>
+                    {cars.map((car) => (
+                        <figure key={car.id} className='flex flex-col aspect-square min-w-0 bg-white border-2 border-red-600 p-2 sm:p-4 transition-transform duration-300 hover:scale-105'>
+                            <img src={car.image} alt={car.name} loading='lazy' className='w-full min-h-0 flex-1 object-contain'/>
 
-                    </div>
+                            <figcaption className='font-dangrek text-center text-base sm:text-xl leading-tight text-neutral-900 mt-2'>
+                                {car.name}
+                            </figcaption>
+                        </figure>
+                    ))}
                 </div>
             </div>
         </div>

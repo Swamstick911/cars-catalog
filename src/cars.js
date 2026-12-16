@@ -1,8 +1,13 @@
+const images = import.meta.glob('./assets/cars/*.png', {
+    eager: true,
+    import: 'default'
+});
+
 const cars = [
 {
     id: 1,
     name: "Lightning McQueen",
-    image: lightning,
+    image: null,
     color: "Red",
     model: "2006 Custom Piston Cup Racer",
     movies: ["Cars", "Cars 2", "Cars 3"],
@@ -236,5 +241,112 @@ const cars = [
     pistonCups: 1,
     voiceActor: "Armie Hammer",
     description: "A technologically advanced next generation racer who threatens McQueen's racing career"
+},
+{
+    id: 18,
+    name: "Cruz Ramirez",
+    image: null,
+    color: "Yellow",
+    model: "2017 CRS Sports Coupe",
+    movies: ["Cars 3"],
+    raceNumber: 51,
+    horsePower: null,
+    topSpeed: 210,
+    pistonCups: 0,
+    voiceActor: "Cristela Alonzo",
+    description: "A racing trainer who discovers her own potential as professional race car"
+},
+{
+    id: 19,
+    name: "Smokey",
+    image: null,
+    color: "Orange",
+    model: "Vintage Pickup Truck",
+    movies: ["Cars 3"],
+    raceNumber: null,
+    horsePower: null,
+    topSpeed: null,
+    pistonCups: 0,
+    voiceActor: "Chris Cooper",
+    description: "Doc Hudson's previous crew chief who helps Lightning McQueen to discover his racing instincts"
+},
+{
+    id: 20,
+    name: "Natalie Certain",
+    image: null,
+    color: "Maroon",
+    model: "Evolv Motors Provoc Quantus 45",
+    movies: ["Cars 3"],
+    raceNumber: null,
+    horsePower: null,
+    topSpeed: null,
+    pistonCups: 0,
+    voiceActor: "Kerry Washington",
+    description: "A racing analyst who uses statistics and mathematics to predict race outcomes"
+},
+{
+    id: 21,
+    name: "Sterling",
+    image: null,
+    color: "Silver",
+    model: "Luxury Coupe",
+    movies: ["Cars 3"],
+    raceNumber: null,
+    horsePower: null,
+    topSpeed: null,
+    pistonCups: 0,
+    voiceActor: "Nathan Fillion",
+    description: "A wealthy businessman who buys Rust-eze and operates it with advanced facilities"
+},
+{
+    id: 22,
+    name: "Miss Fritter",
+    image: null,
+    color: "Yellow",
+    model: "School Bus",
+    movies: ["Cars 3"],
+    raceNumber: "58",
+    horsePower: null,
+    topSpeed: null,
+    pistonCups: 0,
+    voiceActor: "Lea DeLaria",
+    description: "A legendary demolition derby competitior at Thunder Hollow Speedway"
+},
+{
+    id: 23,
+    name: "Cal Weathers",
+    image: null,
+    color: "Dinoco Blue",
+    model: "Capitol Motors Mark II",
+    movies: ["Cars 3"],
+    raceNumber: "42",
+    horsePower: null,
+    topSpeed: null,
+    pistonCups: 0,
+    voiceActor: "Kyle Petty",
+    description: "The King's nephew, a Dinoco-sponsored veteran racer and close friend of Lightning McQueen"
+},
+{
+    id: 24,
+    name: "Bobby Swift",
+    image: null,
+    color: "Purple and Orange",
+    model: "Brawny Motor Co. Spark EA",
+    movies: ["Cars 3"],
+    raceNumber: "19",
+    horsePower: null,
+    topSpeed: null,
+    pistonCups: 0,
+    voiceActor: "Angel Oquendo",
+    description: "An Octane Gain-sponsored veteran racer who enjoys a friendly rivalry with McQueen"
 }
 ]
+
+for (const [path, image] of Object.entries(images)) {
+    const id = parseInt(path.split('/').pop(), 10);
+    const car = cars.find(car => car.id === id);
+
+    if (car) car.image = image;
+}
+
+export default cars;
