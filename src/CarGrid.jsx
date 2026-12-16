@@ -18,14 +18,14 @@ export default function CarGrid({ cars }) {
 
     return (
         <>
-            <div className="grid grid-cols-2 md: grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6 mt-12">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6 mt-12">
                 {cars.length === 0 && (
                     <p className="col-span-full text-center text-white">
                         No cars to match on these filters
                     </p>
                 )}
 
-                {cars.map((item) => {
+                {cars.map((item) => (
                     <button key={item.id}
                     type="button"
                     aria-haspopup="dialog"
@@ -36,7 +36,7 @@ export default function CarGrid({ cars }) {
                             {item.name}
                         </span>
                     </button>
-                })}
+                ))}
             </div>
 
             {car && (

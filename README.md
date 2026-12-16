@@ -1,16 +1,43 @@
-# React + Vite
+# Cars Catalog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Cars Catalog is a website catalog for showcasing the characters of universe of Disney Pixar's Cars!
 
-Currently, two official plugins are available:
+## What does it have??
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Cars Catalog shows every detaila about the important cars in the Cars universe. 
 
-## React Compiler
+Features it shows:
+- Model of the car
+- Horse Power of the car
+- Top Speed
+- Voice actor
+- Name (obv)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+These are all basic but confirmed details about the cars universe got directly from the Disney's official website for Cars.
 
-## Expanding the ESLint configuration
+## AI usage anywhere?
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Honestly, yes I did use AI in this project, during the animations as I am a bit bad at using CSS animations so I took help from AI for that, and that too the animations ideas were mine. The partial code was by it like when I had a typo or like mostly when I didn't understand how to make the function/animation work. 
+
+## Why did I chose CSS animations over things like GSAP?? 
+
+Well I have experience with GSAP a lot, and I think its a bit overused so to challenge myself into learning something new. I wanted to use CSS animations for this project. It really helped me make the project better in my own way and now I know better CSS than before. 
+
+## What I learned from this project??? 
+
+Ooh yeah one of the most important questions. Well I learnt a lot of things like: 
+- UI designing (yeah I designed it all in figma first)
+- Using useState and useEffect in a better way (I didn't completely know about how to use them earlier)
+- and most importantly animations using CSS!!
+
+I was really intrigued by the creativity of the UI I made lol I didn't know that I can make this good UI by myself.
+
+## What tech Stack did I use??
+
+Almost forgot about this one T-T my bad. Here's the tech stack
+- JS (JavaScript and not JerryScript)
+- CSS (Cascading Style Sheets for animation)
+- HTML (HYPERTEXT MARKUP LANGUAGE) (if you dk this then idk what to say)
+- React (yayayaay)
+- TailwindCSS (for all the other things other than animation)
+

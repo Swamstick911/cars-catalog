@@ -57,7 +57,7 @@ export default function Catalog() {
                         <option>901+</option>
                     </select>
 
-                    <select aria-label='Piston Cups' value={hp}
+                    <select aria-label='Piston Cups' value={cups}
                         onChange={(e) => setCups(e.target.value)}
                         className='bg-[#DA2121] rounded-md px-3 py-1 cursor-pointer'>
                         <option value="">Piston Cups</option>
@@ -69,9 +69,7 @@ export default function Catalog() {
 
                 </div>
 
-                <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-12'>
-                    <CarGrid cars={filteredCars} />
-                </div>
+                <CarGrid cars={filteredCars} />
             </div>
         </div>
     );
