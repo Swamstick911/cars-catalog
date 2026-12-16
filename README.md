@@ -1,3 +1,7 @@
+# Disclaimer: 
+
+This project is unaffiliated with the movie production/producer and this is just a fan-made project
+
 # Cars Catalog
 
 Cars Catalog is a website catalog for showcasing the characters of universe of Disney Pixar's Cars!
